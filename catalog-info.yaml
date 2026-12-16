@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: whatsapp-cloud-inbox
+  title: WhatsApp Cloud Inbox
+  description: "Bandeja de entrada estilo WhatsApp Web en Next.js para la WhatsApp Cloud API: envío de mensajes, plantillas y botones interactivos. Fork de gokapso/whatsapp-cloud-inbox."
+  labels:
+    tech-sed.com/tier: "4"
+    tech-sed.com/business-type: experimental
+  annotations:
+    github.com/project-slug: tech-sed/whatsapp-cloud-inbox
+    backstage.io/source-location: url:https://github.com/tech-sed/whatsapp-cloud-inbox/tree/main/
+  tags:
+    - nextjs
+    - react
+    - typescript
+    - whatsapp
+spec:
+  type: website
+  owner: group:default/development
+  lifecycle: experimental
